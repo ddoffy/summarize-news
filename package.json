@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.3",
+    "parse5": "^7.3.0",
+    "zod": "^3.25.67"
+  },
+  "name": "summarize-news",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "swc src -d dist --copy-files",
+    "build-ts": "tsc && chmod 755 dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@swc/cli": "^0.7.7",
+    "@swc/core": "^1.12.9",
+    "@types/node": "^24.0.10",
+    "typescript": "^5.8.3"
+  }
+}
